@@ -2,6 +2,7 @@
 ### Node Upgrade 
 - [X] Switch from callbacks to async/await/promises (as appropriate)  
 - [ ] Migrate to Typescript   
+- [ ] Replace prototype e.g class 
 
 ### General maintenance 
 - [ ] Patch security issues
