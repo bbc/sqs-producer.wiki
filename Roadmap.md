@@ -2,7 +2,7 @@
 ### Node Upgrade 
 - [X] Switch from callbacks to async/await/promises (as appropriate)  
 - [ ] Migrate to Typescript   
-- [ ] Replace prototype e.g class 
+- [ ] [Replace prototype](https://github.com/bbc/sqs-producer/issues/41)
 
 ### General maintenance 
 - [ ] Patch security issues
