@@ -1,6 +1,6 @@
 ## Version 2
 ### Node Upgrade 
-- [ ] Switch from callbacks to async/await/promises (as appropriate)  
+- [X] Switch from callbacks to async/await/promises (as appropriate)  
 - [ ] Migrate to Typescript   
 
 ### General maintenance 
