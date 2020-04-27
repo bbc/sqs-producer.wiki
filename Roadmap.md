@@ -1,7 +1,7 @@
 ## Version 2
 ### Node Upgrade 
 - [X] Switch from callbacks to async/await/promises (as appropriate)  
-- [ ] Migrate to Typescript   
+- [ ] [Migrate to Typescript](https://github.com/bbc/sqs-producer/issues/43)   
 - [ ] [Replace prototype](https://github.com/bbc/sqs-producer/issues/41)
 
 ### General maintenance 
