@@ -5,7 +5,7 @@
 - [X] [Replace prototype](https://github.com/bbc/sqs-producer/issues/41)
 
 ### General maintenance 
-- [ ] Patch security issues
+- [X] Patch security issues
 - [ ] Fix [maintenance issues](https://codeclimate.com/github/BBC/sqs-producer)
 - [ ] Increase/review test coverage
 - [ ] Resolve all outstanding issues/PRs
