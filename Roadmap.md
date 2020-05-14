@@ -9,3 +9,7 @@
 - [ ] Fix [maintenance issues](https://codeclimate.com/github/BBC/sqs-producer)
 - [ ] Increase/review test coverage
 - [ ] Resolve all outstanding issues/PRs
+- [ ] Replace labels 
+- [ ] Re-write docs
+- [ ] PR template 
+- [X] Update contributing guildlines
